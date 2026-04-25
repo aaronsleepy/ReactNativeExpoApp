@@ -83,6 +83,9 @@ export default function HomeScreen() {
           <ThemedText type="defaultSemiBold">app-example</ThemedText>.
         </ThemedText>
       </ThemedView>
+      <Link href="/home">Home</Link>
+      <Link href="/stack">Stack</Link>
+      <Link href="/modal">Modal</Link>
     </ParallaxScrollView>
   );
 }
