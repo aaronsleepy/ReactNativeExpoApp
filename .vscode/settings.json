@@ -1,7 +1,12 @@
 {
   "editor.codeActionsOnSave": {
+    "source.addMissingImports": "explicit",
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",
     "source.sortMembers": "explicit"
-  }
+  },
+
+  "js/ts.preferences.autoImportFileExcludePatterns": [
+    "**/node_modules/typescript/lib/lib.dom.d.ts"
+  ]
 }
